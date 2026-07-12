@@ -1,0 +1,632 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f8f9fa;
+    color: #222;
+    overflow-x: hidden;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+section[id] {
+    scroll-margin-top: 50px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 60px;
+    color: #222;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #0d6efd;
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translateX(-50%);
+}
+
+
+/*=========================
+NAVBAR
+=========================*/
+
+.navbar {
+    padding: 15px 0;
+    transition: .4s;
+    background: #fff !important;
+}
+
+.navbar-brand {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0d6efd !important;
+}
+
+.navbar-brand-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid rgba(13, 110, 253, 0.15);
+}
+
+.nav-link {
+    color: #222 !important;
+    font-weight: 500;
+    margin: 0 12px;
+    transition: .3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+.navbar i {
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: .3s;
+    color: #0d6efd;
+}
+
+.navbar i:hover {
+    color: #0d6efd;
+    transform: scale(1.1);
+}
+
+/*=========================
+HERO
+=========================*/
+.hero {
+    padding: 120px 0;
+    background: linear-gradient(135deg, #edf5ff, #ffffff);
+}
+
+.hero h1 {
+    font-size: 3.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.hero-img {
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .15);
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/*=========================
+BUTTONS
+=========================*/
+
+.btn {
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 600;
+    transition: .4s;
+}
+
+.btn-primary {
+    background: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(13, 110, 253, .3);
+}
+
+.btn-outline-primary:hover {
+    transform: translateY(-4px);
+}
+
+/*=========================
+SEARCH
+=========================*/
+
+.search-section {
+    margin-top: -45px;
+    position: relative;
+    z-index: 10;
+}
+
+.search-box {
+    background: #fff;
+    border-radius: 70px;
+    display: flex;
+    padding: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+}
+
+.search-box input {
+    border: none;
+    box-shadow: none !important;
+    padding-left: 25px;
+}
+
+.search-box button {
+    border-radius: 50px;
+    padding: 12px 35px;
+}
+
+
+/*=========================
+CATEGORY
+=========================*/
+
+.category-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    cursor: pointer;
+    transition: .4s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .05);
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 40px rgba(0, 0, 0, .1);
+}
+
+.category-card i {
+    font-size: 45px;
+    color: #0d6efd;
+    margin-bottom: 18px;
+}
+
+.category-card h5 {
+    font-weight: 600;
+}
+
+
+/*=========================
+DEAL OF THE DAY
+=========================*/
+
+.deal-banner {
+    background: linear-gradient(90deg, #cfd4da 0%, #e9ecef 25%, #ffffff 100%);
+    padding: 56px;
+    color: #222;
+    border-radius: 24px;
+    box-shadow: 0 24px 50px rgba(13, 110, 253, 0.18);
+}
+
+.deal-badge {
+    display: inline-block;
+    background: #cfd4da;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.deal-banner h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.deal-banner p {
+    color: rgba(11, 11, 11, 0.9);
+    margin-bottom: 20px;
+}
+
+.deal-image {
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+    margin: 0 auto;
+}
+
+/*=========================
+BOOK CARD
+=========================*/
+
+.book-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .4s;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .05);
+}
+
+.book-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 50px rgba(0, 0, 0, .12);
+}
+
+.book-card img {
+    height: 320px;
+    width: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.book-card:hover img {
+    transform: scale(1.08);
+}
+
+.cart-item-card {
+    overflow: hidden;
+}
+
+.cart-item-card .btn-close {
+    width: 1.1rem;
+    height: 1.1rem;
+    opacity: 0.9;
+}
+
+.quantity-btn {
+    padding: 0.25rem 0.5rem;
+    min-width: 2rem;
+    font-size: 0.85rem;
+}
+
+
+.quantity-count {
+    min-width: 1.4rem;
+    text-align: center;
+    display: inline-block;
+}
+
+.book-content {
+    padding: 25px;
+}
+
+.book-content h5 {
+    font-weight: 700;
+}
+
+
+.book-content p {
+    color: #777;
+}
+
+.price {
+    color: #0d6efd;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.books-swiper {
+    padding: 20px 0;
+}
+
+.books-swiper .swiper-slide {
+    display: flex;
+    justify-content: center;
+}
+
+.books-swiper .book-card {
+    width: 100%;
+    max-width: 320px;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    color: #0d6efd;
+}
+
+
+/*=========================
+ABOUT
+=========================*/
+
+#about img {
+    border-radius: 25px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
+}
+
+#about h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#about p {
+    color: #666;
+}
+
+#about li {
+    margin-bottom: 15px;
+    font-weight: 500;
+    margin-bottom: 18px;
+    position: relative;
+    padding-left: 35px;
+}
+
+#about li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+/*=========================
+Reviews
+=========================*/
+.review-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .05);
+    height: 100%;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .12);
+}
+
+.review-card p {
+    color: #666;
+    margin: 15px 0;
+}
+
+.review-card h5 {
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 4px;
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.review-img {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.stars {
+    color: #ffc107;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+}
+
+/*=========================
+CONTACT
+=========================*/
+
+form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+}
+
+.form-control {
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+
+/*=========================
+FOOTER
+=========================*/
+
+
+.footer {
+    color: #fff;
+    padding: 60px 0 30px;
+    background: url('wave (1).svg') center/cover no-repeat;
+    color: #fff;
+    padding: 100px;
+}
+
+.footer h3 {
+    font-weight: 700;
+}
+
+.footer p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    transition: transform .3s ease, background .3s ease;
+}
+
+.social-icons a:hover {
+    transform: translateY(-3px);
+    background: #0d6efd;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media(max-width:1200px) {
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+}
+
+@media(max-width:992px) {
+    .hero {
+        padding: 90px 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        margin-bottom: 40px;
+    }
+
+    .hero-img {
+        margin-top: 40px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        gap: 15px;
+        border-radius: 20px;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    #about {
+        text-align: center;
+    }
+
+    #about img {
+        margin-bottom: 40px;
+    }
+}
+
+@media(max-width:768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .navbar-brand {
+        font-size: 1.7rem;
+    }
+
+    .book-card img {
+        height: 260px;
+    }
+
+    .category-card {
+        padding: 30px 20px;
+    }
+
+    form {
+        padding: 25px;
+    }
+}
+
+@media(max-width:576px) {
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: 1.9rem;
+    }
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .book-card img {
+        height: 220px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .search-box {
+        padding: 18px;
+    }
+}
+
+/*=========================
+GOOGLE FONT
+=========================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
