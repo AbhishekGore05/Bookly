@@ -623,6 +623,10 @@ FOOTER
     .search-box {
         padding: 18px;
     }
+.deal-image {
+    max-width: 300px;
+}
+
 }
 
 /*=========================
